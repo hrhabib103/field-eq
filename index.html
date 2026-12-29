@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Field EQ — Word Field Code Assistant</title>
+<style>
+  body { font-family: "Hind Siliguri", "Nirmala UI", sans-serif; margin: 0; background: #f4f6fb; color: #1c2430; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 40px 20px 60px; }
+  h1 { color: #174ea6; margin-bottom: 4px; }
+  .sub { color: #5a6a7d; margin-top: 0; }
+  .card { background: #fff; border: 1px solid #dde5f0; border-radius: 10px; padding: 22px 26px; margin-top: 22px; }
+  ol li { margin-bottom: 10px; line-height: 1.6; }
+  code { background: #eef3fd; padding: 1px 6px; border-radius: 4px; }
+  .btn { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; padding: 12px 22px; border-radius: 6px; font-weight: 700; }
+  .btn:hover { background: #174ea6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Field EQ</h1>
+  <p class="sub">Microsoft Word-এর জন্য Field Code Assistant — ভগ্নাংশ, মূল, ম্যাট্রিক্স, বড় ব্র্যাকেটসহ সব ফিল্ড কোড সহজে বসান।</p>
+
+  <div class="card">
+    <h2>ইনস্টল করার নিয়ম</h2>
+    <ol>
+      <li>নিচের বাটনে চাপ দিয়ে <code>manifest.xml</code> ফাইলটা ডাউনলোড করুন।</li>
+      <li>Word খুলুন। <b>Insert</b> ট্যাব → <b>Add-ins</b> → <b>More Add-ins</b> (বা <b>My Add-ins</b>)।</li>
+      <li><b>Upload My Add-in</b> → <b>Browse</b> করে ডাউনলোড করা <code>manifest.xml</code> ফাইলটা বেছে <b>Upload</b> চাপুন।</li>
+      <li>Home ট্যাবে <b>Field EQ</b> বাটন আসবে — চাপলেই প্যানেল খুলবে।</li>
+    </ol>
+    <p><a class="btn" href="manifest.xml" download>manifest.xml ডাউনলোড করুন</a></p>
+    <p>প্যানেল খুলতে ইন্টারনেট লাগবে। আপডেট এলে আলাদা করে কিছু করতে হবে না — প্যানেল আবার খুললেই নতুনটা পাবেন।</p>
+  </div>
+
+  <div class="card">
+    <h2>ব্যবহার</h2>
+    <ol>
+      <li>Word-এ <code>\f(1,2)</code>, <code>f=1,2</code> বা শুধু <code>15,2</code> লিখে সিলেক্ট করে <b>Convert Selected Text</b> চাপলেই ভগ্নাংশ হয়ে যাবে।</li>
+      <li>অথবা প্যানেলের <b>সব ফিল্ড কোড</b> তালিকা থেকে কোডে ক্লিক করুন — রেডি ফর্ম আসবে, শুধু মান বসিয়ে <b>Word-এ বসান</b> চাপুন।</li>
+      <li>নিজের শর্টকাট বানাতে <b>কাস্টম ফিল্ড কোড</b> সেকশন ব্যবহার করুন।</li>
+    </ol>
+  </div>
+</div>
+</body>
+</html>

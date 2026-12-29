@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OfficeApp
+  xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0"
+  xsi:type="TaskPaneApp">
+
+  <Id>9e6146ea-4c13-4a14-94a7-3b0eaa218224</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>Field EQ</ProviderName>
+  <DefaultLocale>en-US</DefaultLocale>
+
+  <DisplayName DefaultValue="Field EQ"/>
+  <Description DefaultValue="AI-powered Microsoft Word Field Code Assistant."/>
+
+  <IconUrl DefaultValue="https://hrhabib103.github.io/field-eq/assets/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://hrhabib103.github.io/field-eq/assets/icon-80.png"/>
+  <SupportUrl DefaultValue="https://hrhabib103.github.io/field-eq"/>
+
+  <AppDomains>
+    <AppDomain>https://hrhabib103.github.io/field-eq</AppDomain>
+  </AppDomains>
+
+  <Hosts>
+    <Host Name="Document"/>
+  </Hosts>
+
+  <Requirements>
+    <Sets DefaultMinVersion="1.1">
+      <Set Name="WordApi" MinVersion="1.1"/>
+    </Sets>
+  </Requirements>
+
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://hrhabib103.github.io/field-eq/taskpane.html"/>
+  </DefaultSettings>
+
+  <Permissions>ReadWriteDocument</Permissions>
+
+  <VersionOverrides
+    xmlns="http://schemas.microsoft.com/office/taskpaneappversionoverrides"
+    xsi:type="VersionOverridesV1_0">
+
+    <Hosts>
+      <Host xsi:type="Document">
+        <DesktopFormFactor>
+
+          <GetStarted>
+            <Title resid="GetStarted.Title"/>
+            <Description resid="GetStarted.Description"/>
+            <LearnMoreUrl resid="GetStarted.LearnMoreUrl"/>
+          </GetStarted>
+
+          <FunctionFile resid="Commands.Url"/>
+
+          <ExtensionPoint xsi:type="PrimaryCommandSurface">
+            <OfficeTab id="TabHome">
+
+              <Group id="FieldEQ.Group">
+                <Label resid="Group.Label"/>
+
+                <Icon>
+                  <bt:Image size="16" resid="Icon.16"/>
+                  <bt:Image size="32" resid="Icon.32"/>
+                  <bt:Image size="80" resid="Icon.80"/>
+                </Icon>
+
+                <Control xsi:type="Button" id="FieldEQ.OpenPane">
+                  <Label resid="Button.Label"/>
+
+                  <Supertip>
+                    <Title resid="Button.Label"/>
+                    <Description resid="Button.Description"/>
+                  </Supertip>
+
+                  <Icon>
+                    <bt:Image size="16" resid="Icon.16"/>
+                    <bt:Image size="32" resid="Icon.32"/>
+                    <bt:Image size="80" resid="Icon.80"/>
+                  </Icon>
+
+                  <Action xsi:type="ShowTaskpane">
+                    <TaskpaneId>FieldEQ.Taskpane</TaskpaneId>
+                    <SourceLocation resid="Taskpane.Url"/>
+                  </Action>
+
+                </Control>
+              </Group>
+            </OfficeTab>
+          </ExtensionPoint>
+
+        </DesktopFormFactor>
+      </Host>
+    </Hosts>
+
+    <Resources>
+      <bt:Images>
+        <bt:Image id="Icon.16" DefaultValue="https://hrhabib103.github.io/field-eq/assets/icon-16.png"/>
+        <bt:Image id="Icon.32" DefaultValue="https://hrhabib103.github.io/field-eq/assets/icon-32.png"/>
+        <bt:Image id="Icon.80" DefaultValue="https://hrhabib103.github.io/field-eq/assets/icon-80.png"/>
+      </bt:Images>
+
+      <bt:Urls>
+        <bt:Url id="Commands.Url" DefaultValue="https://hrhabib103.github.io/field-eq/commands.html"/>
+        <bt:Url id="Taskpane.Url" DefaultValue="https://hrhabib103.github.io/field-eq/taskpane.html"/>
+        <bt:Url id="GetStarted.LearnMoreUrl" DefaultValue="https://hrhabib103.github.io/field-eq"/>
+      </bt:Urls>
+
+      <bt:ShortStrings>
+        <bt:String id="GetStarted.Title" DefaultValue="Field EQ"/>
+        <bt:String id="Group.Label" DefaultValue="Field EQ"/>
+        <bt:String id="Button.Label" DefaultValue="Field Code Assistant"/>
+      </bt:ShortStrings>
+
+      <bt:LongStrings>
+        <bt:String id="GetStarted.Description" DefaultValue="Use Field EQ to create and insert Microsoft Word field codes."/>
+        <bt:String id="Button.Description" DefaultValue="Open the AI-powered Field Code Assistant."/>
+      </bt:LongStrings>
+    </Resources>
+
+  </VersionOverrides>
+</OfficeApp>
