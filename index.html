@@ -4,6 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Field EQ — Word Field Code Assistant</title>
+<link rel="icon" type="image/png" href="assets/logo.png" />
 <style>
   body { font-family: "Hind Siliguri", "Nirmala UI", sans-serif; margin: 0; background: #f4f6fb; color: #1c2430; }
   .wrap { max-width: 720px; margin: 0 auto; padding: 40px 20px 60px; }
@@ -18,6 +19,7 @@
 </head>
 <body>
 <div class="wrap">
+  <img src="assets/logo.png" alt="Field EQ লোগো" width="96" height="96" style="border-radius:22px" />
   <h1>Field EQ</h1>
   <p class="sub">Microsoft Word-এর জন্য Field Code Assistant — ভগ্নাংশ, মূল, ম্যাট্রিক্স, বড় ব্র্যাকেটসহ সব ফিল্ড কোড সহজে বসান।</p>
 
@@ -31,6 +33,14 @@
     </ol>
     <p><a class="btn" href="manifest.xml" download>manifest.xml ডাউনলোড করুন</a></p>
     <p>প্যানেল খুলতে ইন্টারনেট লাগবে। আপডেট এলে আলাদা করে কিছু করতে হবে না — প্যানেল আবার খুললেই নতুনটা পাবেন।</p>
+    <h3>Upload My Add-in অপশন না থাকলে (Windows)</h3>
+    <ol>
+      <li>ডাউনলোড করা <code>manifest.xml</code> একটা নতুন ফোল্ডারে রাখুন (যেমন <code>C:\Users\আপনার-নাম\FieldEQ</code>)।</li>
+      <li>ফোল্ডারে রাইট-ক্লিক → <b>Properties</b> → <b>Sharing</b> → <b>Advanced Sharing</b> → <b>Share this folder</b>-এ টিক দিয়ে <b>OK</b>।</li>
+      <li>Word-এ <b>File</b> → <b>Options</b> → <b>Trust Center</b> → <b>Trust Center Settings</b> → <b>Trusted Add-in Catalogs</b>।</li>
+      <li>Catalog Url-এ <code>\\আপনার-PC-র-নাম\FieldEQ</code> লিখে <b>Add catalog</b>, তারপর <b>Show in Menu</b>-তে টিক দিয়ে <b>OK</b>।</li>
+      <li>Word বন্ধ করে আবার খুলুন → <b>Home</b> → <b>Add-ins</b> → <b>More Add-ins</b> → <b>SHARED FOLDER</b> ট্যাব → <b>Field EQ</b> বেছে <b>Add</b>।</li>
+    </ol>
   </div>
 
   <div class="card">
