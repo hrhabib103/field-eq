@@ -43,6 +43,9 @@
 
     <Hosts>
       <Host xsi:type="Document">
+        <Runtimes>
+          <Runtime resid="Taskpane.Url" lifetime="long"/>
+        </Runtimes>
         <DesktopFormFactor>
 
           <GetStarted>
@@ -51,7 +54,7 @@
             <LearnMoreUrl resid="GetStarted.LearnMoreUrl"/>
           </GetStarted>
 
-          <FunctionFile resid="Commands.Url"/>
+          <FunctionFile resid="Taskpane.Url"/>
 
           <ExtensionPoint xsi:type="PrimaryCommandSurface">
             <OfficeTab id="TabHome">
@@ -119,4 +122,6 @@
     </Resources>
 
   </VersionOverrides>
+
+  <ExtendedOverrides Url="https://hrhabib103.github.io/field-eq/shortcuts.json"/>
 </OfficeApp>

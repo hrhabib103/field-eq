@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/office-js/extended-manifest.schema.json",
+  "actions": [
+    {
+      "id": "ShowTaskpane",
+      "type": "ExecuteFunction",
+      "name": "${resource.ShowTaskpaneName}"
+    },
+    {
+      "id": "ConvertSelection",
+      "type": "ExecuteFunction",
+      "name": "${resource.ConvertSelectionName}"
+    }
+  ],
+  "shortcuts": [
+    {
+      "action": "ShowTaskpane",
+      "key": {
+        "default": "Ctrl+Alt+E"
+      }
+    },
+    {
+      "action": "ConvertSelection",
+      "key": {
+        "default": "Ctrl+Alt+Shift+E"
+      }
+    }
+  ],
+  "resources": {
+    "default": {
+      "ShowTaskpaneName": {
+        "value": "Field EQ ইনপুট খুলুন"
+      },
+      "ConvertSelectionName": {
+        "value": "সিলেক্ট করা লেখা Field Code করুন"
+      }
+    }
+  }
+}
