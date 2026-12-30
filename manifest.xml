@@ -70,6 +70,7 @@
 
                 <Control xsi:type="Button" id="FieldEQ.OpenPane">
                   <Label resid="Button.Label"/>
+                  <KeyTip>EQ</KeyTip>
 
                   <Supertip>
                     <Title resid="Button.Label"/>

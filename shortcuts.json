@@ -16,13 +16,13 @@
     {
       "action": "ShowTaskpane",
       "key": {
-        "default": "Ctrl+Alt+E"
+        "default": "Ctrl+Shift+Alt+E"
       }
     },
     {
       "action": "ConvertSelection",
       "key": {
-        "default": "Ctrl+Alt+Shift+E"
+        "default": "Ctrl+Shift+Alt+C"
       }
     }
   ],
