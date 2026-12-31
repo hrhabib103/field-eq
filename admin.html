@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field EQ — রিপোর্ট প্যানেল</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Arial,sans-serif;color:#f5f3ff;background:radial-gradient(520px 420px at -120px 0,rgba(124,58,237,.5),transparent 62%),radial-gradient(460px 460px at 115% 80%,rgba(37,99,235,.4),transparent 60%),linear-gradient(160deg,#2e1065,#172554);min-height:100vh;padding:24px}
+h1{margin:0 0 4px}.sub{color:rgba(237,233,254,.75);margin-bottom:20px}
+.card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:16px;margin-bottom:14px;backdrop-filter:blur(16px);box-shadow:0 10px 30px rgba(0,0,0,.24)}
+.badge{display:inline-block;background:rgba(163,230,53,.25);color:#d9f99d;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
+img{max-width:320px;border-radius:12px;border:1px solid rgba(255,255,255,.3);display:block;margin-top:10px}
+button{background:linear-gradient(135deg,#a3e635,#22c55e);border:none;border-radius:12px;padding:9px 16px;font-weight:800;color:#14532d;cursor:pointer}
+</style></head><body>
+<h1>Field EQ — রিপোর্ট প্যানেল</h1>
+<p class="sub">ইউজারদের পাঠানো সমস্যার রিপোর্ট এখানে দেখা যাবে। আপাতত রিপোর্ট ইমেইলে আসছে; এই প্যানেল পরে সরাসরি যুক্ত করা হবে।</p>
+<div id="list"></div>
+<script>
+// Later: replace SAMPLE with live reports from the backend.
+const SAMPLE=[{time:"নমুনা",text:"এখানে ইউজারের লেখা সমস্যা দেখাবে, সাথে স্ক্রিনশট।",shot:""}];
+const list=document.getElementById("list");
+for(const r of SAMPLE){
+  const d=document.createElement("div");d.className="card";
+  d.innerHTML=`<span class="badge">নতুন</span> <small>${r.time}</small><p>${r.text}</p>`+(r.shot?`<img src="${r.shot}">`:"")+`<button>সমাধান হয়েছে</button>`;
+  list.appendChild(d);
+}
+</script></body></html>
